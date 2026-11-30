@@ -1,0 +1,266 @@
+{
+  "gliner": {
+    "model": "urchade/gliner_medium-v2.1",
+    "threshold": 0.3,
+    "n_verses": 31102,
+    "n_spans": 19295,
+    "n_verses_with_spans": 13197,
+    "n_unique_names": 4803
+  },
+  "gazetteer_name_match": {
+    "unique_names": 4803,
+    "both": 922,
+    "openbible_only": 336,
+    "theographic_only": 52,
+    "neither": 3493,
+    "match_openbible": 1258,
+    "match_theographic": 974
+  },
+  "label_agreement": {
+    "n": 19295,
+    "agree": 18199,
+    "rate": 0.9432,
+    "both_positive": 5822,
+    "openbible_only": 1024,
+    "theographic_only": 72,
+    "both_negative": 12377
+  },
+  "training": {
+    "books": [
+      "Gen",
+      "Exod"
+    ],
+    "tune_book": "Josh",
+    "test_book": "Acts",
+    "rows_available": 1749,
+    "rows_used": 350,
+    "hidden": 8,
+    "lr": 0.05,
+    "epochs": 16,
+    "threshold": 0.2828,
+    "joshua_f1": 0.9213,
+    "seed": 0,
+    "loss": "mean squared error",
+    "gliner_score_threshold": 0.6979
+  },
+  "acts": {
+    "baseline_all_spans": {
+      "precision": 0.5536,
+      "recall": 1,
+      "f1": 0.7127,
+      "accuracy": 0.5536,
+      "tp": 351,
+      "fp": 283,
+      "fn": 0,
+      "tn": 0
+    },
+    "baseline_tuned_score": {
+      "precision": 0.8046,
+      "recall": 0.9031,
+      "f1": 0.851,
+      "accuracy": 0.8249,
+      "tp": 317,
+      "fp": 77,
+      "fn": 34,
+      "tn": 206
+    },
+    "micrograd": {
+      "precision": 0.8498,
+      "recall": 0.9829,
+      "f1": 0.9115,
+      "accuracy": 0.8943,
+      "tp": 345,
+      "fp": 61,
+      "fn": 6,
+      "tn": 222
+    },
+    "pytorch": {
+      "precision": 0.8498,
+      "recall": 0.9829,
+      "f1": 0.9115,
+      "accuracy": 0.8943,
+      "tp": 345,
+      "fp": 61,
+      "fn": 6,
+      "tn": 222
+    }
+  },
+  "loss_max_abs_diff": 0,
+  "loss_by_epoch": [
+    {
+      "epoch": 1,
+      "micrograd_train": 2.0425,
+      "pytorch_train": 2.0425,
+      "micrograd_tune": 0.2897,
+      "pytorch_tune": 0.2897,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 2,
+      "micrograd_train": 0.1841,
+      "pytorch_train": 0.1841,
+      "micrograd_tune": 0.2027,
+      "pytorch_tune": 0.2027,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 3,
+      "micrograd_train": 0.1607,
+      "pytorch_train": 0.1607,
+      "micrograd_tune": 0.1903,
+      "pytorch_tune": 0.1903,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 4,
+      "micrograd_train": 0.1548,
+      "pytorch_train": 0.1548,
+      "micrograd_tune": 0.1836,
+      "pytorch_tune": 0.1836,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 5,
+      "micrograd_train": 0.1497,
+      "pytorch_train": 0.1497,
+      "micrograd_tune": 0.178,
+      "pytorch_tune": 0.178,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 6,
+      "micrograd_train": 0.1449,
+      "pytorch_train": 0.1449,
+      "micrograd_tune": 0.1729,
+      "pytorch_tune": 0.1729,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 7,
+      "micrograd_train": 0.1405,
+      "pytorch_train": 0.1405,
+      "micrograd_tune": 0.1684,
+      "pytorch_tune": 0.1684,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 8,
+      "micrograd_train": 0.1365,
+      "pytorch_train": 0.1365,
+      "micrograd_tune": 0.1643,
+      "pytorch_tune": 0.1643,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 9,
+      "micrograd_train": 0.1332,
+      "pytorch_train": 0.1332,
+      "micrograd_tune": 0.1608,
+      "pytorch_tune": 0.1608,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 10,
+      "micrograd_train": 0.1302,
+      "pytorch_train": 0.1302,
+      "micrograd_tune": 0.1578,
+      "pytorch_tune": 0.1578,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 11,
+      "micrograd_train": 0.1276,
+      "pytorch_train": 0.1276,
+      "micrograd_tune": 0.155,
+      "pytorch_tune": 0.155,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 12,
+      "micrograd_train": 0.1252,
+      "pytorch_train": 0.1252,
+      "micrograd_tune": 0.1526,
+      "pytorch_tune": 0.1526,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 13,
+      "micrograd_train": 0.1231,
+      "pytorch_train": 0.1231,
+      "micrograd_tune": 0.1504,
+      "pytorch_tune": 0.1504,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 14,
+      "micrograd_train": 0.1212,
+      "pytorch_train": 0.1212,
+      "micrograd_tune": 0.1485,
+      "pytorch_tune": 0.1485,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 15,
+      "micrograd_train": 0.1195,
+      "pytorch_train": 0.1195,
+      "micrograd_tune": 0.1467,
+      "pytorch_tune": 0.1467,
+      "abs_diff": 0
+    },
+    {
+      "epoch": 16,
+      "micrograd_train": 0.118,
+      "pytorch_train": 0.118,
+      "micrograd_tune": 0.145,
+      "pytorch_tune": 0.145,
+      "abs_diff": 0
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "prev_toward",
+      "importance": 2.7615
+    },
+    {
+      "feature": "prev_in",
+      "importance": 2.2831
+    },
+    {
+      "feature": "prev_unto",
+      "importance": 2.2635
+    },
+    {
+      "feature": "prev_at",
+      "importance": 2.1898
+    },
+    {
+      "feature": "next_prep",
+      "importance": 2.0507
+    },
+    {
+      "feature": "n_words",
+      "importance": 2.0451
+    },
+    {
+      "feature": "next_cap",
+      "importance": 2.0436
+    },
+    {
+      "feature": "prev_towards",
+      "importance": 2.0424
+    }
+  ],
+  "map": {
+    "frames": 66,
+    "accepted_spans": 10123,
+    "plotted_rows": 8233,
+    "missing_coordinates": 1890,
+    "gif_bytes": 385102,
+    "openbible_coords": 8077,
+    "theographic_coords": 156,
+    "threshold": 0.2828,
+    "gif": "gifs/nb1_places_map.gif",
+    "rule": "micrograd score at the Joshua-chosen threshold; OpenBible coordinates, Theographic lat/long as fallback"
+  },
+  "runtime_sec": 221.3
+}
